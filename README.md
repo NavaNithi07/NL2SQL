@@ -78,3 +78,4 @@ export default defineConfig([
 # SQL
 # SQL
 # Nava
+# NL2SQL
