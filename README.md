@@ -75,3 +75,4 @@ export default defineConfig([
 # NL2SQL-
 # NL2SQL
 # NL2SQL
+# SQL
